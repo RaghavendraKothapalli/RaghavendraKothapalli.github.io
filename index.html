@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Raghavendra Kothapalli | AI and full-stack developer</title>
+<link rel="canonical" href="https://raghavendrakothapalli.github.io/"><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0a0a0b">
+<meta property="og:type" content="website"><meta property="og:url" content="https://raghavendrakothapalli.github.io/"><meta property="og:title" content="Raghavendra Kothapalli"><meta property="og:description" content="I build whole products alone: a trading terminal, a Telugu-first delivery app and a career model you can run on the page."><meta property="og:image" content="https://raghavendrakothapalli.github.io/img/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Raghavendra Kothapalli builds whole products alone: a trading terminal, a Telugu-first delivery app and a career model you can run on the page.">
+<link rel="preload" as="image" href="img/me.webp"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Anek+Telugu:wght@400..800&display=swap" rel="stylesheet">
+<style>
+/* One idea: a man, a night, a net of light. Black and silver from top to bottom; only the product screens carry colour. */
+:root{color-scheme:dark;--bg:#0a0a0b;--up:#111113;--ink:#f3f3f0;--soft:#a4a5a6;--line:#2a2b2e;--ease:cubic-bezier(.2,.75,.2,1);--g:max(4.2vw,18px)}
+*{box-sizing:border-box;min-width:0}html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Archivo,"Anek Telugu","Noto Sans Telugu",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}img{display:block;max-width:100%;height:auto}p{max-width:60ch;text-wrap:pretty}
+h2{font-weight:800;font-stretch:108%;font-size:clamp(38px,5.6vw,84px);line-height:.98;letter-spacing:-.035em;text-wrap:balance}h3{font-weight:700;font-size:21px;line-height:1.25;letter-spacing:-.01em}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}button,select,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.big{font-size:clamp(20px,2.05vw,30px);line-height:1.32;font-weight:500;letter-spacing:-.015em}.soft{color:var(--soft)}.note{font-size:14px;line-height:1.5;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border:0;border-radius:3px;font-weight:700;text-decoration:none;background:var(--ink);color:#0a0a0b;transition:background-color .2s,box-shadow .2s}.btn:hover{background:#fff;box-shadow:0 0 34px #dbe8ff66}.btn.gh{background:#0a0a0ba8;color:var(--ink);box-shadow:inset 0 0 0 1px #8a8c90}.btn.gh:hover{box-shadow:inset 0 0 0 1px #fff,0 0 30px #dbe8ff33}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:24px;height:64px;padding:0 var(--g);background:linear-gradient(#0a0a0b 62%,#0a0a0b00)}
+header>a:first-child{font-weight:800;font-stretch:112%;font-size:18px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}header nav{display:flex;align-items:center;gap:clamp(16px,2.6vw,38px)}header nav a{font-weight:600;font-size:15px;text-decoration:none;color:#c9cacb;padding:11px 0}header nav a:hover{color:#fff}header nav a.btn{color:#0a0a0b;min-height:42px;padding:0 18px}
+@media(max-width:680px){header nav a:not(.btn){display:none}}
+#sky{position:fixed;inset:0;height:100lvh;z-index:0;pointer-events:none}#sky canvas{display:block}main{position:relative;z-index:1}#top,#work{background:var(--bg)}#top{position:relative;height:400svh}.pin{position:sticky;top:0;height:100svh;min-height:520px;overflow:hidden}
+#face,#face canvas,#threads{position:absolute;inset:0;width:100%;height:100%}#threads{z-index:3;pointer-events:none}#threads path{fill:none;stroke:#e9f1fb;stroke-opacity:.6;stroke-width:1.1}#threads circle{fill:#fff;filter:drop-shadow(0 0 6px #dbe8ff)}
+#face{z-index:2}#me{position:absolute;width:auto;height:134svh;top:8.5svh;left:50%;transform:translateX(-50%);max-width:none;filter:grayscale(1) contrast(1.1);-webkit-mask:linear-gradient(#000 60%,transparent 72%);mask:linear-gradient(#000 60%,transparent 72%);transition:opacity .5s}#face.live #me{visibility:hidden}
+#stage{background:radial-gradient(60% 62% at 56% 38%,#24272c 0,#131416 46%,transparent 78%)}
+h1 span{position:absolute;left:0;right:0;text-align:center;font-weight:900;white-space:nowrap;letter-spacing:-.045em;line-height:.8;pointer-events:none;will-change:transform}
+#n1{top:calc(64px + 3.4svh);font-stretch:106%;font-size:min(11.1vw,29svh);color:#eeeeea;z-index:1}#n2{bottom:21svh;font-stretch:106%;font-size:min(13.4vw,29svh);color:#fff;z-index:3;text-shadow:0 0 60px #0a0a0b99}
+#foot{position:absolute;z-index:4;left:var(--g);right:var(--g);bottom:4.4svh;display:flex;justify-content:space-between;align-items:flex-end;gap:20px 40px}#foot p{max-width:36ch;font-weight:500}#foot div{display:flex;gap:10px;flex:none}
+.tag{position:absolute;z-index:4;text-decoration:none;line-height:1.3;width:max-content;max-width:210px}.tag b{display:block;font-size:19px;letter-spacing:-.01em}.tag span{font-size:15px;color:#b9bbbd}.tag:hover b{text-decoration:underline;text-decoration-thickness:1px}
+.two{position:absolute;z-index:4;left:var(--g);top:0;bottom:0;width:min(47vw,720px);display:flex;flex-direction:column;justify-content:center;gap:clamp(20px,4svh,44px);padding-top:50px;pointer-events:none}.two h2{font-size:clamp(36px,min(6.1vw,11.5svh),104px)}.two>div{opacity:var(--p,0);transform:translateY(calc((1 - var(--p,0))*46px))}.two p{margin-top:18px;color:#c2c4c6;max-width:50ch}
+@media(max-width:819px){#top{height:340svh}#me{width:auto;height:102svh;top:21.5svh}#n1{font-size:11vw;top:88px}#n2{font-size:13.5vw;bottom:auto;top:calc(88px + 10.6vw)}#foot{flex-direction:column;align-items:flex-start}#foot p{font-size:16px;background:#0a0a0bb8;box-shadow:0 0 24px 16px #0a0a0bb8}.tag span{display:none}.tag b{font-size:16px;background:#0a0a0bd9;padding:9px 10px;margin:0 -10px;border-radius:3px}.two{width:auto;right:var(--g);justify-content:flex-end;padding-bottom:5svh;gap:14px}.two h2{font-size:clamp(30px,9.4vw,44px)}.two p{font-size:16px;margin-top:10px}}
+@media(prefers-reduced-motion:reduce){.two>div{opacity:1;transform:none}}
+</style>
+<header><a href="#top">Raghavendra K.</a><nav aria-label="Sections"><a href="#work">Work</a><a href="#research">Research</a><a href="#about">About</a><a class="btn" href="#contact">Contact me</a></nav></header>
+
+<main>
+<section id="top" aria-label="Introduction"><div class="pin" id="stage">
+ <h1 aria-label="Raghavendra Kothapalli"><span id="n1" aria-hidden="true">RAGHAVENDRA</span><span id="n2" aria-hidden="true">KOTHAPALLI</span></h1>
+ <div id="face"><img id="me" src="img/me.webp" width="960" height="2036" alt="Raghavendra in profile, wearing sunglasses and a checked shirt, hands in his pockets"></div>
+ <svg id="threads" aria-hidden="true"></svg>
+ <a class="tag" id="t1" href="#tradeos" data-at="150,330,-1"><b>TradeOS</b><span>A trading terminal that tests before it trusts</span></a>
+ <a class="tag" id="t2" href="#kwiko" data-at="372,398,1"><b>Kwiko</b><span>Local delivery that opens in Telugu</span></a>
+ <a class="tag" id="t3" href="#model" data-at="62,520,-1"><b>Job model</b><span>Suggests a first job, live on this page</span></a>
+ <a class="tag" id="t4" href="#research" data-at="330,150,1"><b>FinGuardRAG</b><span>Research on catching poisoned reports</span></a>
+ <div id="foot"><p>I'm a final-year computer science student from Andhra Pradesh, and I build whole products on my own. Tap the portrait to throw a net.</p><div><a class="btn" href="#work">See the work</a><a class="btn gh" href="https://github.com/RaghavendraKothapalli" target="_blank" rel="noopener">GitHub</a></div></div>
+ <div class="two"><div id="sayL"><h2>My strategy worked.</h2></div><div id="sayR"><h2>Then I added the fees.</h2><p>I ran one of my trading ideas through 286 trades on Bitcoin, Ethereum and Solana. It had an edge until real costs ate all of it. I wrote that down, closed the study and kept the habit: test it properly before you trust it.</p></div></div>
+</div></section>
+<style>.tag#t1{left:var(--g);top:33svh}.tag#t3{left:calc(var(--g) + 6vw);top:45svh}.tag#t4{right:var(--g);top:31svh}.tag#t2{right:calc(var(--g) + 5vw);top:43svh}@media(max-width:819px){.tag#t1{left:var(--g);top:44svh}.tag#t3{left:var(--g);top:60svh}.tag#t4{right:var(--g);top:46svh}.tag#t2{right:var(--g);top:57svh}}@media(min-width:820px) and (max-height:700px){.tag span{display:none}#top .tag#t1,#top .tag#t4{top:39svh}#top .tag#t2,#top .tag#t3{top:48svh}#top .tag#t3{left:var(--g)}#top .tag#t2{right:var(--g)}#n2{bottom:27svh;font-size:min(13.4vw,26svh)}#foot p{font-size:15px;line-height:1.4}}</style>
+
+<style>
+#say{position:relative;padding:clamp(90px,15vw,240px) var(--g) clamp(90px,12vw,190px)}#say>p{max-width:none;font-weight:800;font-size:clamp(34px,6.3vw,108px);line-height:1.02;letter-spacing:-.045em;text-wrap:balance}#say>p i{font-style:normal;color:#f3f3f0;transition:color .35s}#say>p i.w{color:#4d4f53}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(28px,4vw,70px);margin-top:clamp(50px,7vw,120px)}.ways h3{font-size:clamp(26px,2.6vw,40px);font-weight:800;letter-spacing:-.035em}.ways p{margin-top:10px;color:var(--soft)}@media(max-width:819px){.ways{grid-template-columns:minmax(0,1fr);gap:30px}}
+</style>
+<section id="say" aria-label="What I do"><p id="words">I take an idea from an empty folder to something you can hold, and I keep the honest numbers next to it.</p>
+ <div class="ways"><div><h3>Build</h3><p>Web and mobile apps in React, TypeScript, React Native and Supabase, from the database rules to the last button.</p></div><div><h3>Train</h3><p>Models in Python with XGBoost, Keras and TensorFlow, then tested on people they've never seen.</p></div><div><h3>Prove</h3><p>Backtests that pay real fees and can't look at the next candle. If the idea fails, that goes in the notes too.</p></div></div></section>
+
+<style>
+#rows{position:relative;overflow:clip;padding:clamp(20px,3vw,50px) 0 clamp(80px,10vw,150px);display:grid;gap:clamp(18px,2.4vw,40px)}
+.row{display:flex;gap:clamp(18px,2.4vw,40px);width:max-content;align-items:center;will-change:transform}.row.t{font-weight:900;font-size:clamp(58px,11vw,190px);line-height:.95;letter-spacing:-.05em;white-space:nowrap;gap:.32em}.row.t span:nth-child(even){color:transparent;-webkit-text-stroke:1.5px #8d9095}
+.row.p img{height:clamp(170px,25vw,400px);width:auto;border-radius:clamp(5px,.7vw,12px);box-shadow:0 0 0 1px #3a3d42}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.row{animation:sl linear both;animation-timeline:view(block)}.row.r{animation-name:sr}@keyframes sl{from{transform:translate3d(6vw,0,0)}to{transform:translate3d(calc(-100% + 94vw),0,0)}}@keyframes sr{from{transform:translate3d(calc(-100% + 94vw),0,0)}to{transform:translate3d(6vw,0,0)}}}}
+</style>
+<section id="rows" aria-label="Tools and screens"><div class="row t"><span>Python</span><span>TypeScript</span><span>React</span><span>TensorFlow</span></div><div class="row p r" aria-hidden="true"><img src="img/tos-btc.webp" alt="" height="637" loading="lazy"><img src="img/kw-customer-te.webp" alt="" height="637" loading="lazy"><img src="img/tos-indicators.webp" alt="" height="637" loading="lazy"><img src="img/kw-rider-en.webp" alt="" height="637" loading="lazy"><img src="img/tos-backtest.webp" alt="" height="637" loading="lazy"><img src="img/kw-shop-te.webp" alt="" height="637" loading="lazy"><img src="img/tos-trade.webp" alt="" height="637" loading="lazy"><img src="img/kw-customer-en.webp" alt="" height="637" loading="lazy"></div><div class="row t r"><span>React Native</span><span>Supabase</span><span>XGBoost</span><span>Keras</span></div></section>
+
+<style>
+#work{position:relative;height:420svh}#river{background:#0b0b0c}#work::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:46svh;background:linear-gradient(#0a0a0b,#0a0a0b00);pointer-events:none}#sel{z-index:2}#man,#man canvas{position:absolute;inset:0;width:100%;height:100%}
+#sel{position:absolute;right:var(--g);top:17svh;width:min(43vw,640px);transform-origin:20% 60%}#sel h2{font-size:clamp(54px,min(9.4vw,21svh),168px);font-weight:900;line-height:.86;letter-spacing:-.05em}#sel p{margin-top:22px;max-width:36ch;font-size:19px;font-weight:500;color:#f3f3f0;text-shadow:0 0 18px #0a0a0b,0 0 6px #0a0a0b}
+.catch{position:absolute;inset:64px var(--g) 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,34px);align-content:center;pointer-events:none}.catch a{pointer-events:auto;text-decoration:none;opacity:0;will-change:transform}
+.pic{aspect-ratio:4/3.5;overflow:hidden;border-radius:3px;background:#141518;box-shadow:0 0 0 1px #45484d,0 30px 60px #000a;position:relative}.pic img{position:absolute;transition:transform .7s var(--ease)}.catch a:hover .pic img{transform:scale(1.04)}.catch b{display:block;font-size:clamp(22px,2.3vw,34px);font-weight:800;letter-spacing:-.03em;margin-top:16px;line-height:1.1}.catch span{color:var(--soft);display:block;margin-top:4px}
+.mini{position:absolute;inset:13% 9%;display:grid;align-content:center;gap:9px}.mini i{height:13px;background:linear-gradient(90deg,#8d9197,#f3f6fa);border-radius:1px}.mini i:not(:nth-child(4)){opacity:.4}
+@media(max-width:819px){#work{height:340svh}#sel{left:var(--g);right:var(--g);width:auto;top:11svh}#sel p{margin-top:12px}.catch{grid-template-columns:minmax(0,1fr);gap:14px;align-content:center}.catch a{display:grid;grid-template-columns:38% minmax(0,1fr);gap:0 16px;align-items:center;background:#0f1012;border-radius:3px;padding:10px}.catch b{margin:0;align-self:end}.catch span{align-self:start;font-size:15px}.pic{grid-row:1/3;aspect-ratio:1.15}}
+</style>
+<section id="work" aria-label="Selected work"><div class="pin" id="river"><div id="man" aria-hidden="true"></div>
+ <div id="sel"><h2>Selected work</h2><p>Three products, built alone and caught here. Keep scrolling and he'll throw.</p></div>
+ <div class="catch"><a href="#tradeos"><div class="pic"><img src="img/tos-btc.webp" alt="" style="height:100%;width:auto;max-width:none;left:0"></div><b>TradeOS</b><span>Trading terminal</span></a><a href="#kwiko"><div class="pic"><img src="img/kw-customer-en.webp" alt="" style="width:56%;left:22%;top:9%;border-radius:12px"></div><b>Kwiko</b><span>Delivery app</span></a><a href="#model"><div class="pic"><div class="mini"><i style="width:35%"></i><i style="width:3%"></i><i style="width:9%"></i><i style="width:94%"></i><i style="width:5%"></i><i style="width:3%"></i><i style="width:3%"></i></div></div><b>Job model</b><span>Machine learning</span></a></div>
+</div></section>
+
+<style>
+#week{position:relative;height:360svh}#week .pin>div{position:absolute;left:var(--g);right:var(--g);top:calc(64px + 5svh)}#week h2{font-weight:900;font-size:clamp(40px,min(7.4vw,14svh),130px);line-height:.88;letter-spacing:-.05em}#week p{margin-top:16px;color:#c9cbcd}#week .pin>b{position:absolute;opacity:0;font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;transform:translate(-20%,60%);text-shadow:0 0 10px #0a0a0b,0 0 4px #0a0a0b}
+#week #w1{transform:translate(-50%,-300%)}@media(max-width:819px){#week{height:300svh}#week #w1{transform:translate(-90%,-300%)}}
+</style>
+<section id="week" aria-label="One real week of Bitcoin"><div class="pin"><div><h2>It's raining candles</h2><p>One real week of Bitcoin, 16 to 23 December 2026, falling into place. Scroll back up and it returns to the sky.</p></div><b id="w0"></b><b id="w1"></b></div></section>
+
+<style>
+.job{position:relative;padding:clamp(80px,10vw,160px) var(--g) clamp(40px,5vw,80px);border-top:1px solid var(--line)}
+.job>h2{font-weight:900;font-size:clamp(64px,15.6vw,270px);line-height:.8;letter-spacing:-.06em;margin-left:-.045em}
+.meta{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px clamp(30px,6vw,110px);margin:clamp(28px,3.4vw,54px) 0 clamp(36px,4.5vw,70px)}.meta .soft a{color:var(--ink)}
+.shot{position:relative}@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.shot{perspective:1500px}.scr{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 46%;transform-origin:50% 100%}@keyframes up{from{transform:rotateX(34deg) scale(.86)}}.wd{display:inline-block;white-space:nowrap}.wd i{display:inline-block;font-style:normal;animation:let linear both;animation-timeline:view(block);animation-range:entry calc(var(--i)*3%) cover calc(24% + var(--i)*1.1%)}@keyframes let{from{transform:translate3d(0,120%,0) rotate(9deg);opacity:0}}.nums b{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 30%}@keyframes rise{from{transform:translate3d(0,70px,0)}}}}.job{overflow-x:clip}.shot .scr{border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px #34373b,0 60px 120px -30px #000,0 -30px 120px -40px #cfe0ff2e}.scr img{width:100%;aspect-ratio:1478/637;object-fit:cover;object-position:left top}.scr img[hidden]{display:none}
+.tabs{display:flex;gap:4px 26px;flex-wrap:wrap;margin-top:16px}.tabs button{background:none;border:0;border-bottom:2px solid transparent;min-height:46px;padding:0;font-weight:600;color:var(--soft)}.tabs button[aria-pressed=true]{color:#fff;border-color:#fff}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px clamp(20px,3vw,50px);margin:clamp(50px,6vw,100px) 0}.nums b{display:block;font-weight:900;font-size:clamp(56px,8vw,136px);line-height:.82;letter-spacing:-.06em}.nums span{display:block;margin-top:14px;max-width:24ch;line-height:1.35;color:var(--soft)}
+.desk{position:relative;background:var(--up);border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px var(--line);margin-top:28px}.dtop{display:flex;flex-wrap:wrap;gap:6px 30px;align-items:baseline;padding:18px 20px 12px}.dtop strong{font-size:28px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.dtop span{color:var(--soft);font-variant-numeric:tabular-nums}
+#chart{display:block;width:100%;height:clamp(290px,38vw,460px);touch-action:pan-y}#scrub{display:block;width:100%;height:44px;margin:0;accent-color:#f3f3f0;padding:0 20px}
+.dbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 20px 20px}.dbar button{min-height:48px;padding:0 20px;border:0;border-radius:3px;font-weight:700;background:#26272b;color:#fff}#play{background:var(--ink);color:#0a0a0b;min-width:104px}#buy{background:#37c48d;color:#04150d}#sell{background:#f66a6c;color:#210305}.dbar button:disabled{opacity:.38;cursor:default}
+.pl{margin-left:auto;display:flex;gap:26px}.pl div{font-size:14px;color:var(--soft);line-height:1.2}.pl b{display:block;font-size:22px;color:#fff;font-variant-numeric:tabular-nums}
+@media(max-width:819px){.meta{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.pl{margin-left:0;width:100%;justify-content:space-between}.scr img{aspect-ratio:1.25}}
+</style>
+<section class="job" id="tradeos"><h2>TradeOS</h2>
+ <div class="meta"><p class="big">A trading terminal for people who want to test a strategy honestly before they risk money on it.</p><p class="soft">I started it in July 2026 as one HTML file and grew it, alone, into a React and TypeScript product with live Binance data, paper trading and a replay engine that never sees the next candle. Fixed code makes every trading decision; AI only explains. It's invite-only while I build. <a href="https://www.linkedin.com/company/tradeos-terminal/" target="_blank" rel="noopener">Follow it on LinkedIn</a></p></div>
+ <div class="shot"><div class="scr" id="scr"><img src="img/tos-trade.webp" width="1478" height="637" alt="TradeOS trade page: an XRP chart with a planned long position, watchlist and paper order ticket"><img src="img/tos-btc.webp" width="1478" height="637" alt="TradeOS showing Bitcoin with a live order book" hidden><img src="img/tos-backtest.webp" width="1478" height="637" alt="TradeOS replaying a week of Bitcoin, with five strategies to choose from" hidden><img src="img/tos-indicators.webp" width="1478" height="665" alt="TradeOS indicator library explaining how to read each indicator" hidden></div>
+ <div class="tabs" id="tabs" role="group" aria-label="TradeOS screens"><button aria-pressed="true">Plan a trade</button><button aria-pressed="false">Order book</button><button aria-pressed="false">Replay the past</button><button aria-pressed="false">Learn an indicator</button></div></div>
+ <div class="nums"><div><b>45</b><span>indicators, each with a plain explanation</span></div><div><b>61</b><span>drawing tools, from trend lines to Elliott waves</span></div><div><b>5</b><span>rule-based strategies in the backtester</span></div><div><b>286</b><span>trades in the study that ruled one of them out</span></div></div>
+ <div class="meta" style="margin-bottom:0"><h2>Trade last week's Bitcoin</h2><p class="soft" style="align-self:end">Real half-hour candles, 10,000 practice dollars. Press play, buy or sell, and watch what the fees do. You can't see ahead, and neither could my strategies.</p></div>
+ <div class="desk"><div class="dtop"><strong id="px">$46,511</strong><span id="when">BTC/USDT</span><span id="pos">No position</span></div>
+  <canvas id="chart" role="img" aria-label="Bitcoin candle chart, replayed one candle at a time"></canvas>
+  <label for="scrub" style="position:absolute;clip-path:inset(50%)">Replay position</label><input type="range" id="scrub" min="60" max="336" value="232">
+  <div class="dbar"><button id="play">Play</button><button id="buy">Buy</button><button id="sell">Sell</button><button id="close" disabled>Close</button><button id="reset">Start over</button>
+   <div class="pl" aria-live="off"><div>Before fees<b id="gross">$0</b></div><div>Fees<b id="fees">$0</b></div><div>You keep<b id="net">$0</b></div></div></div></div>
+ 
+ <p class="note" style="margin-top:12px">Fees are 0.059% a side, the Delta Exchange India taker rate with GST that I used in my own tests. Practice only, not trading advice.</p>
+</section>
+
+<style>
+.kw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px clamp(28px,5vw,90px);align-items:center}.kw li{padding:20px 0;border-top:1px solid var(--line)}.kw li p{color:var(--soft);margin-top:4px}
+.lang{display:inline-flex;box-shadow:inset 0 0 0 1px #4a4c50;border-radius:3px;padding:4px;margin-bottom:26px}.lang button{min-height:44px;padding:0 20px;border:0;border-radius:2px;background:none;font-weight:700}.lang button[aria-pressed=true]{background:var(--ink);color:#0a0a0b}
+.fan{position:relative;display:flex;justify-content:center;perspective:1500px;padding:10px 0 20px}.fan::before{content:"";position:absolute;inset:-6% 0;background:radial-gradient(50% 50% at 50% 46%,#cfe0ff24,transparent)}
+.ph{flex:none;position:relative;width:clamp(170px,22vw,310px);border-radius:clamp(22px,3vw,40px);padding:clamp(6px,.7vw,9px);background:#050506;box-shadow:0 0 0 1.5px #55585d,0 50px 80px -18px #000;transition:transform .7s var(--ease)}.ph img{border-radius:clamp(17px,2.4vw,32px);width:100%;aspect-ratio:585/1266}
+.ph:nth-child(1){transform:translateX(24%) translateY(5%) rotateY(calc(20deg + var(--x,0)*8deg)) scale(.88)}.ph:nth-child(2){z-index:2;transform:translateZ(40px) rotateY(calc(var(--x,0)*8deg)) rotateX(calc(var(--y,0)*-5deg))}.ph:nth-child(3){transform:translateX(-24%) translateY(5%) rotateY(calc(-20deg + var(--x,0)*8deg)) scale(.88)}
+.who{position:relative;display:flex;justify-content:space-around;max-width:640px;margin:8px auto 0;font-weight:600}
+@media(max-width:900px){.kw{grid-template-columns:minmax(0,1fr)}.ph{width:clamp(150px,34vw,260px)}}@media(max-width:520px){.fan{margin:0 -18px}.ph{width:45vw}.ph:nth-child(1){transform:translateX(38%) translateY(5%) rotateY(18deg) scale(.86)}.ph:nth-child(3){transform:translateX(-38%) translateY(5%) rotateY(-18deg) scale(.86)}}
+</style>
+<section class="job" id="kwiko"><h2>Kwiko</h2>
+ <div class="meta"><p class="big">Groceries, food and home services for Kovvur, my home town on the Godavari.</p><p class="soft">One React Native app with a Supabase backend, built alone. The screens here are the real app running on sample shops and prices; it hasn't launched yet. <a href="https://github.com/RaghavendraKothapalli/kwiko" target="_blank" rel="noopener">Read the code on GitHub</a></p></div>
+ <div class="kw"><ul><li><h3>It opens in Telugu</h3><p>English is one tap away. Most apps do it the other way round.</p></li><li><h3>One app, three jobs</h3><p>Your phone number decides whether you see the customer, shop or rider app. The database enforces it, so nobody can pick a role they don't have.</p></li><li><h3>Riders aren't followed</h3><p>A rider's location is one row that gets overwritten. It says where they are during a delivery and keeps no record of where they've been.</p></li></ul>
+ <div style="text-align:center"><div class="lang" id="lang" role="group" aria-label="App language"><button data-l="te" aria-pressed="true" lang="te">తెలుగు</button><button data-l="en" aria-pressed="false">English</button></div><div class="fan" id="fan"><div class="ph"><img data-k="shop" src="img/kw-shop-te.webp" width="585" height="1266" alt="Kwiko shop dashboard"></div><div class="ph"><img data-k="customer" src="img/kw-customer-te.webp" width="585" height="1266" alt="Kwiko customer home screen"></div><div class="ph"><img data-k="rider" src="img/kw-rider-te.webp" width="585" height="1266" alt="Kwiko delivery partner screen"></div></div>
+  <div class="who"><span>Shop</span><span>Customer</span><span>Rider</span></div></div></div>
+</section>
+
+<style>
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px clamp(32px,6vw,110px)}.sl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 26px}.sl label{display:block;font-weight:600;font-size:16px}.sl output{float:right;font-variant-numeric:tabular-nums}.sl input{width:100%;height:30px;accent-color:#f3f3f0;margin:0;display:block}
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 26px;margin-bottom:22px}.sk label{font-weight:600}.sk select{display:block;width:100%;height:48px;margin-top:4px;border:1px solid #55585d;border-radius:3px;background:var(--up);padding:0 10px;font-size:17px}
+.try{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.try button,.poison button{min-height:46px;padding:0 16px;border:1px solid #55585d;border-radius:3px;background:none;font-weight:600}.try button:hover,.poison button:hover{border-color:#fff}
+.ans small{font-size:17px;display:block;color:var(--soft)}.ans strong{display:block;font-weight:900;font-size:clamp(42px,5.4vw,92px);line-height:.9;letter-spacing:-.05em;margin:8px 0 30px}
+.pb{display:grid;grid-template-columns:200px minmax(0,1fr) 48px;gap:12px;align-items:center;height:38px;font-weight:600}.pb span{white-space:nowrap}.pb i{height:20px;background:linear-gradient(90deg,#80848a,#fff);border-radius:1px;transition:width .35s var(--ease),opacity .3s;min-width:2px}.pb u{text-decoration:none;text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:819px){.lab{grid-template-columns:minmax(0,1fr)}.ans{order:-1}}@media(max-width:480px){.pb{grid-template-columns:162px minmax(0,1fr) 40px;font-size:14px;gap:8px}.sl{gap:6px 18px}}
+</style>
+<section class="job" id="model"><h2 style="font-size:clamp(58px,13.4vw,232px)">Job model</h2>
+ <div class="meta"><p class="big">Which job fits you? Move the sliders and my trained model answers as you go.</p><p class="soft">I trained four kinds of model on 786 student records. XGBoost scored best in cross-validation, and this is that model, all 2,800 of its trees, running in your browser. Nothing you enter leaves the page.</p></div>
+ <div class="lab"><div><div class="sk"><label for="s1">Top skill<select id="s1"></select></label><label for="s2">Second skill<select id="s2"></select></label></div><div class="sl" id="sl"></div>
+  <div class="try" id="try"><button data-p="Python,C/C++,80,76,74,76,74,78,70,7,6,3">Good at everything</button><button data-p="TensorFlow,Deep Learning,79,78,63,63,87,69,70,8,6,2">Loves maths</button><button data-p="Oracle,MySQL,63,89,76,72,48,62,74,6,5,1">Lives in databases</button><button data-p="Ansible,Wireshark,79,63,81,89,77,75,78,6,6,1">Runs the network</button><button data-p="Photoshop,Figma,35,35,46,34,18,28,73,3,9,4">Always drawing</button><button data-p="Angular,Node.js,59,83,81,47,30,39,51,4,8,7">Hackathon regular</button></div></div>
+ <div class="ans"><small>The model suggests</small><strong id="job" aria-live="polite">Software Engineer</strong><div id="bars"></div>
+  <p class="note" style="margin-top:20px">97.6% accurate in cross-validation and 96.2% on 236 students it had never seen. It learned from a small classroom dataset, so treat it as a demo, not career advice. <a href="https://github.com/RaghavendraKothapalli/Student-Job-Profile-Suggester" target="_blank" rel="noopener">See the notebook and code</a></p></div></div>
+</section>
+
+<style>
+.gate{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3.4vw,60px);align-items:stretch;margin-top:34px}.poison{display:flex;flex-wrap:wrap;gap:8px}.poison button[aria-pressed=true]{background:var(--ink);color:#0a0a0b;border-color:var(--ink)}
+.doc{background:#e9e9e5;color:#141416;padding:28px 26px;border-radius:2px;box-shadow:0 0 90px #dbe8ff22}.doc h3{font-size:25px;margin-bottom:14px}.doc dl{margin:0;display:grid;gap:9px}.doc dt{font-size:14px;color:#55575a}.doc dd{margin:-6px 0 0;font-weight:700;font-size:20px;line-height:1.2}.doc .bad{background:#141416;color:#fff;padding:1px 7px;margin-left:-7px;justify-self:start}
+.chk{display:grid;align-content:center}.chk li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;padding:16px 4px;border-top:1px solid var(--line);line-height:1.35;color:var(--soft);transition:background-color .3s,color .3s}.chk b{color:var(--ink)}.chk li.no,.chk li.eh{background:var(--ink);color:#0a0a0b;padding-inline:14px}.chk li.no b,.chk li.eh b{color:#0a0a0b}.chk li.eh{background:#8f9296}
+.out{display:flex;flex-direction:column;justify-content:center;gap:16px}.out strong{font-weight:900;font-size:clamp(50px,6.4vw,108px);line-height:.85;letter-spacing:-.055em}.out q{display:block;quotes:"“" "”";font-size:20px;line-height:1.4;color:#c9cbcd}
+@media(max-width:900px){.gate{grid-template-columns:minmax(0,1fr)}}@media(max-width:420px){.chk li{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+<section class="job" id="research"><h2 style="font-size:clamp(44px,9.2vw,160px);line-height:.88;letter-spacing:-.05em">Catching the poisoned report</h2>
+ <div class="meta"><p class="big">AI assistants answer money questions by looking up documents. Slip in one doctored copy and the answer is wrong, and still sounds sure.</p><p class="soft">FinGuardRAG is my capstone research. It puts five checks between the documents and the AI, so a tampered figure is caught before anyone repeats it. Tamper with the report below and watch.</p></div>
+ <div class="poison" id="poison" role="group" aria-label="Tamper with the report"><button aria-pressed="false">Leave it alone</button><button aria-pressed="true">Change the number</button><button aria-pressed="false">Change the year</button><button aria-pressed="false">Swap the company</button><button aria-pressed="false">Fake the source</button></div>
+ <div class="gate"><div class="doc"><h3>Annual report</h3><dl id="doc"></dl></div><ul class="chk" id="chk"></ul><div class="out" aria-live="polite"><strong id="ver">Blocked</strong><q id="reply"></q></div></div>
+ <p class="note" style="margin-top:26px">This shows the design with a made-up company. The project is at the proposal stage: I've designed and presented the architecture, database, checks and risk score, and the prototype comes next.</p>
+</section>
+
+<style>
+.rows{margin-top:clamp(50px,7vw,110px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px clamp(28px,4vw,70px)}.rows h3{font-size:25px;padding-bottom:12px;border-bottom:1px solid #8a8c90}.rows li{padding:13px 0;border-bottom:1px solid var(--line);line-height:1.35}.rows li span{display:block;color:var(--soft);font-size:15px}@media(max-width:900px){.rows{grid-template-columns:minmax(0,1fr)}}
+#contact{position:relative;min-height:100svh;overflow:hidden;border-top:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end;padding:120px var(--g) 6svh}#cloth{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}#contact>div{position:relative;pointer-events:none}#contact a,#contact button{pointer-events:auto}
+#contact h2{font-weight:900;font-size:clamp(60px,15vw,260px);line-height:.8;letter-spacing:-.06em;margin-left:-.04em}.mail{display:flex;flex-wrap:wrap;gap:16px 22px;align-items:center;margin-top:clamp(26px,4vw,56px)}.mail a.em{font-size:clamp(20px,2.7vw,38px);font-weight:700;letter-spacing:-.02em;overflow-wrap:anywhere}.ln{display:flex;flex-wrap:wrap;gap:10px 30px;margin-left:auto;font-weight:600}.ln a{padding:10px 0}@media(max-width:819px){.ln{margin-left:0}}
+</style>
+<section class="job" id="about"><h2 style="font-size:clamp(44px,8.4vw,146px);line-height:.88;letter-spacing:-.05em">Three languages, one pair of hands</h2>
+ <div class="meta" style="margin-bottom:0"><p class="big">I grew up around Kovvur and Rajahmundry and speak Telugu, Hindi and English. I'm finishing a B.Tech in Computer Science (AI and machine learning) at Lovely Professional University and graduate in June 2027.</p><p class="soft">I learn by building something complete, using it, and being honest about what it can't do yet. I'm looking for internships and full-time roles in AI and machine learning, data, product and software.</p></div>
+ <div class="rows"><div><h3>What I work with</h3><ul><li>Python, TypeScript, JavaScript, C++, C, SQL<span>Languages</span></li><li>React, React Native, Expo, Zustand, Vite<span>Apps and interfaces</span></li><li>Supabase, PostgreSQL, MongoDB, REST, WebSocket<span>Data and backend</span></li><li>scikit-learn, XGBoost, Pandas, Keras, TensorFlow<span>Machine learning</span></li></ul></div>
+ <div><h3>Certificates</h3><ul><li><a href="https://coursera.org/verify/EJUPLA7X1GX" target="_blank" rel="noopener" id="c1">Deep Learning with Keras and TensorFlow</a><span>IBM, September 2026</span></li><li>Technology Job Simulation<span>Deloitte on Forage, December 2025</span></li><li>Mastering Data Structures and Algorithms<span>Board Infinity, July 2025</span></li></ul></div>
+ <div><h3>Recognition</h3><ul><li>Brain tumour detection patent proposal<span>AI with quantum computing ideas, accepted by LPU's research division (DRD)</span></li><li>Five stars on HackerRank<span>Python, HTML and Java</span></li><li>Seven-person review paper<span>My part covers financial language models and reliability</span></li></ul></div></div>
+
+</section>
+
+<section id="contact"><canvas id="cloth" aria-hidden="true"></canvas><div><h2>Let's talk</h2>
+ <div class="mail"><a class="em" href="mailto:raghavendra2004.3@gmail.com">raghavendra2004.3@gmail.com</a><button class="btn" id="copy">Copy email</button><p class="ln"><a href="https://www.linkedin.com/in/raghavendrakothapalli" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/RaghavendraKothapalli" target="_blank" rel="noopener">GitHub</a><a href="#top">Back to top</a></p></div></div></section>
+</main>
+
+<script src="data.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="net.js"></script>
+<script src="candles.js"></script>
+<script src="hero.js"></script>
+<script src="thrower.js"></script>
+<script src="sky.js"></script>
+</body></html>
