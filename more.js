@@ -8,7 +8,7 @@ const $=i=>document.getElementById(i), calm=matchMedia('(prefers-reduced-motion:
   const A={wind:14,sun:560,rh:52,t:31,rain:false};
   /* the same estimate the app uses: moving dry air plus sunshine, on a shirt holding 0.7 mm of water */
   const hours=a=>{ const vpd=.6108*Math.exp(17.27*a.t/(a.t+237.3))*(1-a.rh/100), u=a.wind/3.6*.75, air=2*.26*(1+.54*u)*vpd*10/24, sun=.5*a.sun*3600/2.45e6, r=.35*(air+sun); return r>0?.7/r:99; };
-  const say=()=>{ const h=hours(A), m=Math.round(h*60/5)*5, v=A.rain?['Bring it in','It’s raining.']:h>12?['Not today','More than 12 hours in this air. Dry it indoors.']:[m<60?m+' min':Math.floor(m/60)+' h'+(m%60?' '+m%60+' min':''),A.wind>=36?'Quick, but use good pegs.':h<2?'Hang everything you own.':h<5?'A normal day on the line.':'Start early.'];
+  const say=()=>{ const h=hours(A), m=Math.round(h*60/5)*5, v=A.rain?['Bring it in','It’s raining.']:h>12?['Too damp','More than 12 hours in this air. Wait for some sun, or dry it indoors.']:[m<60?m+' min':Math.floor(m/60)+' h'+(m%60?' '+m%60+' min':''),A.wind>=36?'Quick, but use good pegs.':h<2?'Hang everything you own.':h<5?'A normal day on the line.':'Start early.'];
     $('dry').textContent=v[0]; $('drysay').textContent=v[1]; const V=[A.wind,A.sun,A.rh,A.t], U=[' km/h',' W/m²','%','°C']; I.forEach((e,i)=>{ e.value=V[i]; e.previousElementSibling.textContent=Math.round(V[i])+U[i]; }); };
   I.forEach((e,i)=>e.addEventListener('input',()=>{ A[['wind','sun','rh','t'][i]]=+e.value; A.rain=false; mark(null); $('src').textContent=NOTE; say(); wake(); }));
   const NOTE='An estimate from air dryness, wind and sunshine. It hasn’t been timed against real clothes yet.', mark=b=>$('skies').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
