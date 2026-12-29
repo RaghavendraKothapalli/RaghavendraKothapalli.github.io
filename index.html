@@ -6,7 +6,8 @@
 <link rel="canonical" href="https://raghavendrakothapalli.in/"><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0a0a0b">
 <meta property="og:type" content="website"><meta property="og:url" content="https://raghavendrakothapalli.in/"><meta property="og:title" content="Raghavendra Kothapalli"><meta property="og:description" content="I build whole products alone: a trading terminal, a Telugu-first delivery app and a career model you can run on the page."><meta property="og:image" content="https://raghavendrakothapalli.in/img/og.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Raghavendra Kothapalli builds whole products alone: a trading terminal, a Telugu-first delivery app and a career model you can run on the page.">
+<meta name="description" content="Raghavendra Kothapalli builds whole products alone: a trading terminal, a Telugu-first delivery app, a weather app and a career model you can run on the page.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Raghavendra Kothapalli","url":"https://raghavendrakothapalli.in/","jobTitle":"AI and full-stack developer","alumniOf":{"@type":"CollegeOrUniversity","name":"Lovely Professional University"},"sameAs":["https://github.com/RaghavendraKothapalli","https://www.linkedin.com/in/raghavendrakothapalli"]}</script>
 <link rel="preload" as="image" href="img/me.webp"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Anek+Telugu:wght@400..800&display=swap" rel="stylesheet">
 <style>
@@ -136,6 +137,18 @@ h1 span{position:absolute;left:0;right:0;text-align:center;font-weight:900;white
 </section>
 
 <style>
+.washline{position:relative;height:clamp(300px,64svh,660px);margin:0 calc(var(--g)*-1) clamp(16px,2.4vw,36px);touch-action:pan-y}.washline canvas{position:absolute;inset:0;width:100%;height:100%}#rope{pointer-events:none}@media(max-width:819px){.washline{height:clamp(300px,min(92vw,60svh),560px)}#clothesline .ans{order:0}}.ans .sub{font-size:20px;color:#c9cbcd;margin:-12px 0 22px}
+.try button[aria-pressed=true]{background:var(--ink);color:#0a0a0b;border-color:var(--ink)}.more{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+</style>
+<section class="job" id="clothesline"><h2 style="font-size:clamp(50px,14.2vw,246px)">Clothesline</h2>
+ <div class="meta"><p class="big">A weather app that answers the question people at home actually ask: will it dry?</p><p class="soft">It started as a small page and is now a live terrace with ten-day forecasts, air quality and river levels for any town. No account, nothing to install. Change the weather below and the line moves with it.</p></div>
+ <div class="washline" role="img" aria-label="Clothes on a line, moving with the wind you choose"><canvas id="wash"></canvas><canvas id="rope"></canvas></div>
+ <div class="lab"><div><div class="sl"><label>Wind<output></output><input type="range" id="lw" min="0" max="50"></label><label>Sunshine<output></output><input type="range" id="lu" min="0" max="1000" step="10"></label><label>Humidity<output></output><input type="range" id="lh" min="15" max="100"></label><label>Temperature<output></output><input type="range" id="lt" min="5" max="45"></label></div>
+  <div class="try" id="skies"><button data-now aria-pressed="false">Kovvur right now</button><button data-v="11,820,34,39" aria-pressed="false">May afternoon</button><button data-v="42,300,60,30" aria-pressed="false">Before the storm</button><button data-v="24,40,96,26,1" aria-pressed="false">Monsoon</button><button data-v="3,0,90,19" aria-pressed="false">Winter night</button></div></div>
+ <div class="ans"><small>A cotton shirt dries in</small><strong id="dry" aria-live="polite"></strong><p class="sub" id="drysay"></p><p class="note" id="src">An estimate from air dryness, wind and sunshine. It hasn’t been timed against real clothes yet.</p><p class="more"><a class="btn" href="https://raghavendrakothapalli.in/weather-app/" target="_blank" rel="noopener">Open Clothesline</a><a class="btn gh" href="https://github.com/RaghavendraKothapalli/weather-app" target="_blank" rel="noopener">See the code</a></p></div></div>
+</section>
+
+<style>
 .lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px clamp(32px,6vw,110px)}.sl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 26px}.sl label{display:block;font-weight:600;font-size:16px}.sl output{float:right;font-variant-numeric:tabular-nums}.sl input{width:100%;height:30px;accent-color:#f3f3f0;margin:0;display:block}
 .sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 26px;margin-bottom:22px}.sk label{font-weight:600}.sk select{display:block;width:100%;height:48px;margin-top:4px;border:1px solid #55585d;border-radius:3px;background:var(--up);padding:0 10px;font-size:17px}
 .try{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.try button,.poison button{min-height:46px;padding:0 16px;border:1px solid #55585d;border-radius:3px;background:none;font-weight:600}.try button:hover,.poison button:hover{border-color:#fff}
@@ -166,6 +179,25 @@ h1 span{position:absolute;left:0;right:0;text-align:center;font-weight:900;white
 </section>
 
 <style>
+.two-up{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:70px clamp(32px,6vw,110px);margin-top:clamp(36px,4.5vw,70px)}.two-up h3{font-size:clamp(26px,2.6vw,40px);font-weight:800;letter-spacing:-.035em}.two-up h3+p{margin:10px 0 24px;color:var(--soft)}
+.in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 26px}.in label{font-weight:600}.in input{display:block;width:100%;height:50px;margin-top:4px;border:1px solid #55585d;border-radius:3px;background:var(--up);padding:0 14px;font-size:20px;font-weight:600;letter-spacing:.04em}.in.one{grid-template-columns:minmax(0,1fr)}
+.big-out{display:block;font-weight:900;font-size:clamp(42px,5.4vw,92px);line-height:1;letter-spacing:-.05em;margin:26px 0 4px;overflow-wrap:anywhere}
+#rg{display:grid;gap:5px;margin-top:26px}#rg b{display:grid;place-items:center;min-height:30px;font-weight:700;font-size:19px}#rg i{aspect-ratio:1.25;border-radius:3px;background:#1a1b1e;box-shadow:inset 0 0 0 1px #2a2b2e}#rg i.y{background:#f3f3f0;box-shadow:none}#rg i.end{outline:2px solid #f3f3f0;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){#rg i{animation:pop .3s var(--ease) both;animation-delay:calc(var(--d)*26ms)}@keyframes pop{from{opacity:0;transform:scale(.6)}}}
+#cb{display:flex;flex-wrap:wrap;gap:5px;margin-top:26px;min-height:54px}#cb i{width:44px;height:54px;display:grid;place-items:center;border-radius:3px;font-style:normal;font-weight:800;font-size:24px;background:#f3f3f0;color:#0a0a0b}#cb i.c1{background:#5b5e64;color:#fff}#cb i.c2{background:#b9bbbf}#cb i.c3{background:#2c2e32;color:#fff}
+@media(max-width:819px){.two-up{grid-template-columns:minmax(0,1fr)}#cb i{width:34px;height:44px;font-size:20px}}
+</style>
+<section class="job" id="small"><h2 style="font-size:clamp(46px,10.4vw,180px);line-height:.86;letter-spacing:-.05em">Small puzzles</h2>
+ <div class="two-up"><div><h3>Does it match?</h3><p>A tiny pattern matcher. A dot stands for any one character, and a star repeats the one before it. Each square is one yes or no, worked out from the squares before it.</p>
+  <div class="in"><label>Text<input id="rs" value="caat" maxlength="10" autocomplete="off" autocapitalize="off" spellcheck="false"></label><label>Pattern<input id="rp" value="ca*." maxlength="10" autocomplete="off" autocapitalize="off" spellcheck="false"></label></div>
+  <div class="try" id="rtry"><button data-r="kovvur|kov*ur">kov*ur</button><button data-r="aaaa|a*">a*</button><button data-r="telugu|t.*u">t.*u</button><button data-r="cat|c.">c.</button></div>
+  <div id="rg" aria-hidden="true"></div><strong class="big-out" id="rv" aria-live="polite"></strong><p class="note"><span id="rt"></span> <a href="https://github.com/RaghavendraKothapalli/Regex-Pattern-Matcher-Subset-of-Regex-" target="_blank" rel="noopener">C++ and JavaScript code</a></p></div>
+ <div><h3>Squeeze a word</h3><p>Runs of the same letter shrink to the letter and a count. Type something with a lot of repeats.</p>
+  <div class="in one"><label>Text<input id="cs" value="aaaabcccdd" maxlength="24" autocomplete="off" autocapitalize="off" spellcheck="false"></label></div>
+  <div id="cb" aria-hidden="true"></div><strong class="big-out" id="co" aria-live="polite"></strong><p class="note"><span id="ct"></span> <a href="https://github.com/RaghavendraKothapalli/String-Compression-Tool" target="_blank" rel="noopener">C++ and JavaScript code</a></p></div></div>
+</section>
+
+<style>
 .rows{margin-top:clamp(50px,7vw,110px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px clamp(28px,4vw,70px)}.rows h3{font-size:25px;padding-bottom:12px;border-bottom:1px solid #8a8c90}.rows li{padding:13px 0;border-bottom:1px solid var(--line);line-height:1.35}.rows li span{display:block;color:var(--soft);font-size:15px}@media(max-width:900px){.rows{grid-template-columns:minmax(0,1fr)}}
 #contact{position:relative;min-height:100svh;overflow:hidden;border-top:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end;padding:120px var(--g) 6svh}#cloth{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}#contact>div{position:relative;pointer-events:none}#contact a,#contact button{pointer-events:auto}
 #contact h2{font-weight:900;font-size:clamp(60px,15vw,260px);line-height:.8;letter-spacing:-.06em;margin-left:-.04em}.mail{display:flex;flex-wrap:wrap;gap:16px 22px;align-items:center;margin-top:clamp(26px,4vw,56px)}.mail a.em{font-size:clamp(20px,2.7vw,38px);font-weight:700;letter-spacing:-.02em;overflow-wrap:anywhere}.ln{display:flex;flex-wrap:wrap;gap:10px 30px;margin-left:auto;font-weight:600}.ln a{padding:10px 0}@media(max-width:819px){.ln{margin-left:0}}
@@ -173,8 +205,8 @@ h1 span{position:absolute;left:0;right:0;text-align:center;font-weight:900;white
 <section class="job" id="about"><h2 style="font-size:clamp(44px,8.4vw,146px);line-height:.88;letter-spacing:-.05em">Three languages, one pair of hands</h2>
  <div class="meta" style="margin-bottom:0"><p class="big">I grew up around Kovvur and Rajahmundry and speak Telugu, Hindi and English. I'm finishing a B.Tech in Computer Science (AI and machine learning) at Lovely Professional University and graduate in June 2027.</p><p class="soft">I learn by building something complete, using it, and being honest about what it can't do yet. I'm looking for internships and full-time roles in AI and machine learning, data, product and software.</p></div>
  <div class="rows"><div><h3>What I work with</h3><ul><li>Python, TypeScript, JavaScript, C++, C, SQL<span>Languages</span></li><li>React, React Native, Expo, Zustand, Vite<span>Apps and interfaces</span></li><li>Supabase, PostgreSQL, MongoDB, REST, WebSocket<span>Data and backend</span></li><li>scikit-learn, XGBoost, Pandas, Keras, TensorFlow<span>Machine learning</span></li></ul></div>
- <div><h3>Certificates</h3><ul><li><a href="https://coursera.org/verify/EJUPLA7X1GX0" target="_blank" rel="noopener" id="c1">Deep Learning with Keras and TensorFlow</a><span>IBM, September 2026</span></li><li>Technology Job Simulation<span>Deloitte on Forage, December 2025</span></li><li>Mastering Data Structures and Algorithms<span>Board Infinity, July 2025</span></li></ul></div>
- <div><h3>Recognition</h3><ul><li>Brain tumour detection patent proposal<span>AI with quantum computing ideas, accepted by LPU's research division (DRD)</span></li><li>Five stars on HackerRank<span>Python, HTML and Java</span></li><li>Seven-person review paper<span>My part covers financial language models and reliability</span></li></ul></div></div>
+ <div><h3>Certificates</h3><ul><li><a href="https://coursera.org/verify/EJUPLA7X1GX0" target="_blank" rel="noopener" id="c1">Deep Learning with Keras and TensorFlow</a><span>IBM, September 2026</span></li><li>Technology Job Simulation<span>Deloitte on Forage, December 2025</span></li><li>Mastering Data Structures and Algorithms<span>Board Infinity, July 2025</span></li><li>Introduction to Hardware and Operating Systems<span>IBM, September 2024</span></li><li>The Bits and Bytes of Computer Networking<span>Google, September 2024</span></li></ul></div>
+ <div><h3>Recognition</h3><ul><li>Brain tumour detection patent proposal<span>AI with quantum computing ideas, accepted by LPU's research division (DRD)</span></li><li>Five stars on HackerRank<span>Python, HTML and Java</span></li><li>Paper on RAG for factually consistent text<span>IEEE format, with two co-authors, December 2025</span></li><li>Seven-person review paper<span>My part covers financial language models and reliability</span></li></ul></div></div>
 
 </section>
 
@@ -185,6 +217,7 @@ h1 span{position:absolute;left:0;right:0;text-align:center;font-weight:900;white
 <script src="data.js"></script>
 <script src="model.js"></script>
 <script src="app.js"></script>
+<script src="more.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="net.js"></script>
 <script src="candles.js"></script>

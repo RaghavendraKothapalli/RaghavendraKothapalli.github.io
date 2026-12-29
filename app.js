@@ -1,4 +1,4 @@
-/* Everything on the page except the 3D scene (see bridge.js). */
+/* Everything on the page except the 3D scene. */
 {
 const $=i=>document.getElementById(i), root=document.documentElement, calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const press=(group,b)=>group.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
