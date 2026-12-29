@@ -1,4 +1,4 @@
-/* Two sections: a clothesline that moves with the wind you choose, and two small algorithms you can poke. */
+/* A clothesline that moves with the wind you choose. */
 {
 const $=i=>document.getElementById(i), calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
@@ -88,22 +88,5 @@ const $=i=>document.getElementById(i), calm=matchMedia('(prefers-reduced-motion:
   let asked=false; const io=new IntersectionObserver(e=>{ on=e[0].isIntersecting; if(on&&!asked){ asked=true; now($('skies').querySelector('[data-now]')); } if(!calm)wake(); }); io.observe($('clothesline'));
   document.addEventListener('visibilitychange',()=>{ if(!calm)wake(); });
   const pad=cv.parentNode; pad.addEventListener('pointermove',e=>{ const r=cv.getBoundingClientRect(),x=(e.clientX-r.left)/m,y=(e.clientY-r.top)/m, c=v=>Math.max(-.25,Math.min(.25,v)); if(mx>-90){ vx=c(x-mx); vy=c(y-my); } mx=x;my=y; }); pad.addEventListener('pointerleave',()=>mx=my=-99); say(); window.WASH={hours,A,sim};
-}
-
-/* ---------- pattern matcher ---------- */
-{
-  const esc=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
-  const run=()=>{ const s=[...$('rs').value], p=[...$('rp').value], m=s.length, n=p.length, D=Array.from({length:m+1},()=>Array(n+1).fill(false)), bad=p[0]==='*'; D[0][0]=true;
-    for(let j=2;j<=n;j++)if(p[j-1]==='*')D[0][j]=D[0][j-2];
-    if(!bad)for(let i=1;i<=m;i++)for(let j=1;j<=n;j++){ if(p[j-1]==='*'){ D[i][j]=D[i][j-2]; if(p[j-2]==='.'||p[j-2]===s[i-1])D[i][j]=D[i][j]||D[i-1][j]; } else if(p[j-1]==='.'||p[j-1]===s[i-1])D[i][j]=D[i-1][j-1]; }
-    $('rg').style.gridTemplateColumns=`repeat(${n+2},minmax(0,1fr))`; $('rg').style.maxWidth=(n+2)*58+'px';
-    $('rg').innerHTML='<b></b><b></b>'+p.map(c=>`<b>${esc(c)}</b>`).join('')+D.map((r,i)=>`<b>${i?esc(s[i-1]):''}</b>`+r.map((v,j)=>`<i class="${v?'y':''}${i===m&&j===n?' end':''}" style="--d:${i+j}"></i>`).join('')).join('');
-    const ok=!bad&&D[m][n]; $('rv').textContent=bad?'Can’t start with *':ok?'Match':'No match'; $('rt').textContent=bad?'There is nothing before the star to repeat.':`${(m+1)*(n+1)} yes-or-no answers. The outlined corner is the result.`; };
-  $('rs').addEventListener('input',run); $('rp').addEventListener('input',run); $('rtry').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b)return; [$('rs').value,$('rp').value]=b.dataset.r.split('|'); run(); }); run();
-}
-/* ---------- string squeezer ---------- */
-{
-  const run=()=>{ const s=[...$('cs').value], R=[]; s.forEach(c=>{ const l=R[R.length-1]; l&&l[0]===c?l[1]++:R.push([c,1]); }); $('cb').replaceChildren(...R.flatMap(([c,n],k)=>Array.from({length:n},()=>{ const e=document.createElement('i'); e.textContent=c===' '?'␣':c; e.className='c'+k%4; return e; }))); const o=R.map(([c,n])=>c+(n>1?n:'')).join(''); $('co').textContent=o||'Type something'; $('ct').textContent=s.length?`${s.length} character${s.length>1?'s':''} in, ${[...o].length} out.`:''; };
-  $('cs').addEventListener('input',run); run();
 }
 }

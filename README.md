@@ -8,7 +8,6 @@ The code behind **[raghavendrakothapalli.in](https://raghavendrakothapalli.in)**
 - Trade last week's Bitcoin with practice dollars and watch what the fees do
 - A job model with 2,800 trees runs entirely in your browser
 - Change the wind and the clothesline moves with it, using live weather from Kovvur
-- A pattern matcher that shows every step of its working
 - Tamper with a report and see which checks catch it
 
 Plain HTML, CSS and JavaScript with three.js. There is no build step: serve the folder and open it.
